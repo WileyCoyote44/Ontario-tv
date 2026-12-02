@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CHCHDT.ca" tvg-name="CHCH Hamilton" group-title="Canada - Ontario",CHCH Hamilton
+http://185.246.209.113/CHCHHD/index.m3u8
+#EXTINF:-1 tvg-id="CP24.ca" tvg-name="CP24 Toronto" group-title="Canada - Ontario",CP24 Toronto
+https://tvsen6.aynaott.com/cp24/index.m3u8
