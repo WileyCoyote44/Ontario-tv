@@ -1,0 +1,19 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="CBC Toronto" group-title="Canada",CBC Toronto
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+
+#EXTINF:-1 tvg-name="CTV Toronto" group-title="Canada",CTV Toronto
+http://stream.cammonitorplus.net/1712/index.m3u8
+
+#EXTINF:-1 tvg-name="CTV 2" group-title="Canada",CTV 2
+http://stream.cammonitorplus.net/1731/index.m3u8
+
+#EXTINF:-1 tvg-name="NTV" group-title="Canada",NTV
+http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012
+
+#EXTINF:-1 tvg-name="CHCH" group-title="Canada",CHCH
+http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/222841
+
+#EXTINF:-1 tvg-name="CBC News" group-title="Canada",CBC News
+https://cbcnewshd-f.akamaihd.net/i/cbcnews_1@8981/index_2500_av-p.m3u8
